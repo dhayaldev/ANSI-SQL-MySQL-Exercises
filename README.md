@@ -169,8 +169,6 @@ By completing this project, the following SQL concepts are demonstrated:
 
 **Aswin Dhayal S**
 
-B.Tech Information Technology
-
 ---
 
 ## License
